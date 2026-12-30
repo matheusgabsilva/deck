@@ -45,6 +45,6 @@
     }
   ],
   "Software": {
-    "MinVersion": "3.3.0"
+    "MinVersion": "3.0.0"
   }
 }
