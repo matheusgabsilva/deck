@@ -1,0 +1,21 @@
+{
+  "Name": "Analog Clock",
+  "Description": "Display time in real-time",
+  "Actions": [
+    {
+      "Name": "Clock",
+      "Tooltip": "Change clock style"
+    }
+  ],
+  "Localization": {
+    "Face": "Face",
+    "Digital": "Digital",
+    "Black": "Black",
+    "Blue": "Blue",
+    "Blueish": "Blueish",
+    "Green": "Green",
+    "Red": "Red",
+    "White": "White",
+    "Transparent": "Transparent"
+  }
+}
