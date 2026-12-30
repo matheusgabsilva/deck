@@ -1,0 +1,13 @@
+{
+  "name": "com-matheus-decktest-ulanzi-plugin",
+  "version": "0.1.0",
+  "description": "Proof-of-concept Ulanzi Studio V3.1.0 plugin for Ulanzi Deck D200",
+  "type": "module",
+  "main": "plugin/app.js",
+  "engines": {
+    "node": ">=20.12.2"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
