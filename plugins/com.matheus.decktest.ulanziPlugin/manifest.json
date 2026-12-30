@@ -1,0 +1,50 @@
+{
+  "Author": "Matheus Silva",
+  "Name": "Deck Test",
+  "Description": "Proof-of-concept plugin for Ulanzi Deck D200 validating lifecycle, keydown/keyup events, and state updates.",
+  "Detail": "Minimal Ulanzi Studio V3.1.0 proof-of-concept plugin targeting the Ulanzi Deck D200. Displays DECK TEST, detects keydown/keyup events, logs test messages, and toggles visual state while pressed.",
+  "Icon": "assets/icons/plugin.png",
+  "Version": "0.1.0",
+  "Category": "Deck Test",
+  "CategoryIcon": "assets/icons/category.png",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "UUID": "com.matheus.ulanzistudio.decktest",
+  "Actions": [
+    {
+      "Name": "DECK TEST",
+      "Icon": "assets/icons/action.png",
+      "Tooltip": "Proof-of-concept button that detects press/release and updates state.",
+      "UUID": "com.matheus.ulanzistudio.decktest.button",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Idle",
+          "Image": "assets/icons/state-idle.png"
+        },
+        {
+          "Name": "Pressed",
+          "Image": "assets/icons/state-pressed.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "SupportedInKeyLogicActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": ["Keypad"],
+      "Devices": ["D200", "D200H", "D200X"]
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.11"
+    }
+  ],
+  "Software": {
+    "MinVersion": "3.3.0"
+  }
+}
